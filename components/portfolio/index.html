@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Hasil Cetak — Hikmah Grafika</title>
+  <meta name="description" content="Galeri portofolio hasil cetak dan proyek advertising Hikmah Grafika untuk berbagai bisnis, instansi, dan acara.">
+  <meta property="og:title" content="Portofolio — Hikmah Grafika">
+  <meta property="og:description" content="Lihat dokumentasi hasil cetak banner, brosur, stiker, kartu nama, dan neon box dari Hikmah Grafika.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/animations.css">
+  <link rel="stylesheet" href="./portfolio.css">
+</head>
+<body class="hg-embed-body">
+  <main>
+    <section class="hg-portfolio" aria-labelledby="hg-portfolio-heading">
+      <div class="hg-container">
+        <header class="hg-section-header hg-reveal">
+          <span class="hg-eyebrow">Portofolio Karya</span>
+          <h1 id="hg-portfolio-heading" class="hg-title">Hasil Cetak &amp; Proyek Advertising Terpilih</h1>
+          <p class="hg-subtitle">
+            Klik salah satu karya di bawah untuk melihat detail pengerjaan dan spesifikasi proyek yang telah kami selesaikan.
+          </p>
+        </header>
+
+        <div class="hg-portfolio-filter-bar" role="group" aria-label="Filter kategori portofolio">
+          <button type="button" class="hg-portfolio-filter-btn is-active" data-hg-portfolio-filter="all" aria-pressed="true">Semua Karya</button>
+          <button type="button" class="hg-portfolio-filter-btn" data-hg-portfolio-filter="banner" aria-pressed="false">Banner &amp; Spanduk</button>
+          <button type="button" class="hg-portfolio-filter-btn" data-hg-portfolio-filter="cetak-kertas" aria-pressed="false">Cetak Kertas</button>
+          <button type="button" class="hg-portfolio-filter-btn" data-hg-portfolio-filter="stiker" aria-pressed="false">Stiker &amp; Label</button>
+          <button type="button" class="hg-portfolio-filter-btn" data-hg-portfolio-filter="digital-printing" aria-pressed="false">Digital Printing</button>
+          <button type="button" class="hg-portfolio-filter-btn" data-hg-portfolio-filter="advertising" aria-pressed="false">Advertising</button>
+        </div>
+
+        <div id="hg-portfolio-grid" class="hg-portfolio-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="hg-lightbox" class="hg-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="hg-lightbox-title">
+    <div class="hg-lightbox-dialog">
+      <button type="button" id="hg-lightbox-close" class="hg-lightbox-close" aria-label="Tutup preview">&times;</button>
+      <img id="hg-lightbox-img" src="" alt="" class="hg-lightbox-img">
+      <div class="hg-lightbox-body">
+        <span id="hg-lightbox-cat" class="hg-portfolio-cat"></span>
+        <h2 id="hg-lightbox-title" class="hg-lightbox-title"></h2>
+        <p id="hg-lightbox-caption" class="hg-lightbox-caption"></p>
+        <a id="hg-lightbox-wa" href="#" target="_blank" rel="noopener noreferrer" class="hg-btn hg-btn--primary hg-btn--sm">
+          Pesan Proyek Serupa via WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/main.js" defer></script>
+  <script src="../../assets/data/portfolio.js" defer></script>
+  <script src="../../assets/js/portfolio.js" defer></script>
+</body>
+</html>

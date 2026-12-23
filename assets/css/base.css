@@ -1,0 +1,171 @@
+/* ==========================================================================
+   Hikmah Grafika Design System — Base & Shared Components
+   Namespace: .hg-*
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+body.hg-embed-body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  background-color: var(--hg-color-white);
+  color: var(--hg-color-dark);
+  font-family: var(--hg-font-sans);
+  font-size: var(--hg-text-base);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.hg-embed-body--gray {
+  background-color: var(--hg-color-gray-100);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Container */
+.hg-container {
+  width: 100%;
+  max-width: var(--hg-container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 3vw, 2rem);
+}
+
+.hg-section {
+  width: 100%;
+  padding-block: var(--hg-section-py);
+}
+
+/* Section Header */
+.hg-section-header {
+  max-width: 680px;
+  margin-bottom: var(--hg-space-8);
+}
+
+.hg-section-header--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.hg-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--hg-space-2);
+  font-size: var(--hg-text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--hg-color-primary);
+  background-color: var(--hg-color-primary-soft);
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--hg-radius-full);
+  margin-bottom: var(--hg-space-3);
+}
+
+.hg-title {
+  margin: 0 0 var(--hg-space-3);
+  font-size: clamp(1.625rem, 3vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  color: var(--hg-color-dark);
+}
+
+.hg-subtitle {
+  margin: 0;
+  font-size: var(--hg-text-base);
+  color: var(--hg-color-text-secondary);
+  line-height: 1.65;
+}
+
+/* Buttons */
+.hg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--hg-space-2);
+  padding: 0.8125rem 1.5rem;
+  border-radius: var(--hg-radius-sm);
+  font-size: var(--hg-text-sm);
+  font-weight: 600;
+  line-height: 1.2;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: background-color var(--hg-transition-fast),
+              border-color var(--hg-transition-fast),
+              color var(--hg-transition-fast),
+              transform var(--hg-transition-fast),
+              box-shadow var(--hg-transition-fast);
+  white-space: nowrap;
+}
+
+.hg-btn:focus-visible {
+  outline: 2px solid var(--hg-color-primary);
+  outline-offset: 2px;
+}
+
+.hg-btn--primary {
+  background-color: var(--hg-color-primary);
+  color: var(--hg-color-white);
+  box-shadow: 0 4px 14px rgba(244, 119, 33, 0.25);
+}
+
+.hg-btn--primary:hover {
+  background-color: var(--hg-color-primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(244, 119, 33, 0.32);
+}
+
+.hg-btn--outline {
+  background-color: var(--hg-color-white);
+  color: var(--hg-color-dark);
+  border-color: var(--hg-color-gray-300);
+}
+
+.hg-btn--outline:hover {
+  border-color: var(--hg-color-dark);
+  background-color: var(--hg-color-gray-50);
+}
+
+.hg-btn--sm {
+  padding: 0.5625rem 1rem;
+  font-size: var(--hg-text-xs);
+}
+
+/* Accessibility utility */
+.hg-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hikmah Grafika — Component Preview Center</title>
+  <meta name="description" content="Pusat preview komponen modular Hikmah Grafika untuk integrasi Google Sites dan Cloudflare Pages.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <style>
+    .hg-preview-header {
+      background-color: var(--hg-color-dark);
+      color: var(--hg-color-white);
+      padding-block: 1.75rem;
+      border-bottom: 3px solid var(--hg-color-primary);
+    }
+    .hg-preview-brand {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .hg-preview-title {
+      margin: 0;
+      font-size: 1.375rem;
+      font-weight: 700;
+    }
+    .hg-preview-sub {
+      margin: 0.25rem 0 0;
+      font-size: var(--hg-text-sm);
+      color: var(--hg-color-gray-300);
+    }
+    .hg-preview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+    }
+    .hg-preview-card {
+      background: var(--hg-color-white);
+      border: 1px solid var(--hg-color-gray-200);
+      border-radius: var(--hg-radius-md);
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: var(--hg-shadow-sm);
+    }
+    .hg-preview-card h2 {
+      margin: 0 0 0.35rem;
+      font-size: 1.125rem;
+      color: var(--hg-color-dark);
+    }
+    .hg-preview-card p {
+      margin: 0;
+      font-size: var(--hg-text-sm);
+      color: var(--hg-color-text-secondary);
+    }
+    .hg-preview-path {
+      display: block;
+      margin-top: 0.75rem;
+      padding: 0.45rem 0.65rem;
+      background: var(--hg-color-gray-100);
+      border-radius: var(--hg-radius-sm);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.75rem;
+      color: var(--hg-color-dark);
+      word-break: break-all;
+    }
+    .hg-preview-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .hg-status-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--hg-radius-full);
+      margin-bottom: 0.5rem;
+    }
+    .hg-status-badge--ready {
+      background: rgba(22, 163, 74, 0.12);
+      color: #15803d;
+    }
+    .hg-status-badge--pending {
+      background: var(--hg-color-gray-200);
+      color: var(--hg-color-dark-muted);
+    }
+    .hg-tokens-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1.5rem;
+      padding: 1rem 1.25rem;
+      background: var(--hg-color-white);
+      border: 1px solid var(--hg-color-gray-200);
+      border-radius: var(--hg-radius-md);
+    }
+    .hg-swatch {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: var(--hg-text-xs);
+      font-weight: 600;
+    }
+    .hg-swatch-box {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: 1px solid var(--hg-color-gray-300);
+    }
+  </style>
+</head>
+<body class="hg-embed-body hg-embed-body--gray">
+  <header class="hg-preview-header">
+    <div class="hg-container hg-preview-brand">
+      <div>
+        <h1 class="hg-preview-title">Hikmah Grafika — Component Preview Center</h1>
+        <p class="hg-preview-sub">Arsitektur Hybrid: Google Sites + Cloudflare Pages</p>
+      </div>
+      <a href="./preview/embed-tester.html" class="hg-btn hg-btn--primary hg-btn--sm">
+        Buka Iframe Embed Tester
+      </a>
+    </div>
+  </header>
+
+  <main class="hg-section">
+    <div class="hg-container">
+      <div class="hg-tokens-bar" aria-label="Design System Color Tokens">
+        <div class="hg-swatch">
+          <span class="hg-swatch-box" style="background:#F47721;"></span>
+          <span>Primary Accent (#F47721)</span>
+        </div>
+        <div class="hg-swatch">
+          <span class="hg-swatch-box" style="background:#202020;"></span>
+          <span>Dark (#202020)</span>
+        </div>
+        <div class="hg-swatch">
+          <span class="hg-swatch-box" style="background:#FFFFFF;"></span>
+          <span>White (#FFFFFF)</span>
+        </div>
+        <div class="hg-swatch">
+          <span class="hg-swatch-box" style="background:#F5F5F5;"></span>
+          <span>Light Gray (#F5F5F5)</span>
+        </div>
+      </div>
+
+      <div class="hg-preview-grid">
+        <article class="hg-preview-card">
+          <div>
+            <span class="hg-status-badge hg-status-badge--ready">Siap (Tahap 2)</span>
+            <h2>A. Hero Section</h2>
+            <p>Headline utama, deskripsi singkat, CTA konsultasi WhatsApp, dan visual studio percetakan.</p>
+            <code class="hg-preview-path">/components/hero/index.html</code>
+          </div>
+          <div class="hg-preview-actions">
+            <a href="./components/hero/index.html" target="_blank" class="hg-btn hg-btn--primary hg-btn--sm">Preview Standalone</a>
+            <a href="./preview/embed-tester.html?component=hero" class="hg-btn hg-btn--outline hg-btn--sm">Test Iframe</a>
+          </div>
+        </article>
+
+        <article class="hg-preview-card">
+          <div>
+            <span class="hg-status-badge hg-status-badge--ready">Siap (Tahap 3)</span>
+            <h2>B. Services Section</h2>
+            <p>7 layanan utama: Banner &amp; Spanduk, Stiker, Kartu Nama, Brosur, Undangan, Digital Printing, Advertising.</p>
+            <code class="hg-preview-path">/components/services/index.html</code>
+          </div>
+          <div class="hg-preview-actions">
+            <a href="./components/services/index.html" target="_blank" class="hg-btn hg-btn--primary hg-btn--sm">Preview Standalone</a>
+            <a href="./preview/embed-tester.html?component=services" class="hg-btn hg-btn--outline hg-btn--sm">Test Iframe</a>
+          </div>
+        </article>
+
+        <article class="hg-preview-card">
+          <div>
+            <span class="hg-status-badge hg-status-badge--ready">Siap (Tahap 3)</span>
+            <h2>C. Product Catalog</h2>
+            <p>Kartu produk dengan gambar WebP, deskripsi, filter kategori interaktif, dan CTA konsultasi.</p>
+            <code class="hg-preview-path">/components/catalog/index.html</code>
+          </div>
+          <div class="hg-preview-actions">
+            <a href="./components/catalog/index.html" target="_blank" class="hg-btn hg-btn--primary hg-btn--sm">Preview Standalone</a>
+            <a href="./preview/embed-tester.html?component=catalog" class="hg-btn hg-btn--outline hg-btn--sm">Test Iframe</a>
+          </div>
+        </article>
+
+        <article class="hg-preview-card">
+          <div>
+            <span class="hg-status-badge hg-status-badge--ready">Siap (Tahap 3)</span>
+            <h2>D. Portfolio Gallery</h2>
+            <p>Galeri hasil cetak responsif dengan filter kategori proyek dan lightbox ringan.</p>
+            <code class="hg-preview-path">/components/portfolio/index.html</code>
+          </div>
+          <div class="hg-preview-actions">
+            <a href="./components/portfolio/index.html" target="_blank" class="hg-btn hg-btn--primary hg-btn--sm">Preview Standalone</a>
+            <a href="./preview/embed-tester.html?component=portfolio" class="hg-btn hg-btn--outline hg-btn--sm">Test Iframe</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+/* ==========================================================================
+   Hikmah Grafika Design System — Design Tokens
+   Namespace: --hg-*
+   ========================================================================== */
+
+:root {
+  /* Brand Colors */
+  --hg-color-primary: #F47721;
+  --hg-color-primary-hover: #DC6412;
+  --hg-color-primary-soft: rgba(244, 119, 33, 0.10);
+  --hg-color-dark: #202020;
+  --hg-color-dark-muted: #4A4A4A;
+  --hg-color-text-secondary: #5C5C5C;
+  --hg-color-white: #FFFFFF;
+  --hg-color-gray-50: #FAFAFA;
+  --hg-color-gray-100: #F5F5F5;
+  --hg-color-gray-200: #E8E8E8;
+  --hg-color-gray-300: #D4D4D4;
+
+  /* Typography */
+  --hg-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+
+  /* Type Scale */
+  --hg-text-xs: 0.75rem;      /* 12px */
+  --hg-text-sm: 0.875rem;     /* 14px */
+  --hg-text-base: 1rem;       /* 16px */
+  --hg-text-lg: 1.125rem;     /* 18px */
+  --hg-text-xl: 1.25rem;      /* 20px */
+  --hg-text-2xl: 1.5rem;      /* 24px */
+  --hg-text-3xl: 2rem;        /* 32px */
+  --hg-text-4xl: clamp(2rem, 4vw, 2.75rem);
+
+  /* Spacing */
+  --hg-space-1: 0.25rem;
+  --hg-space-2: 0.5rem;
+  --hg-space-3: 0.75rem;
+  --hg-space-4: 1rem;
+  --hg-space-5: 1.25rem;
+  --hg-space-6: 1.5rem;
+  --hg-space-8: 2rem;
+  --hg-space-10: 2.5rem;
+  --hg-space-12: 3rem;
+  --hg-space-16: 4rem;
+
+  /* Layout */
+  --hg-container-max: 1200px;
+  --hg-section-py: clamp(2.25rem, 4vw, 3.75rem);
+
+  /* Radii */
+  --hg-radius-sm: 6px;
+  --hg-radius-md: 10px;
+  --hg-radius-lg: 16px;
+  --hg-radius-full: 9999px;
+
+  /* Shadows */
+  --hg-shadow-sm: 0 1px 3px rgba(32, 32, 32, 0.06), 0 1px 2px rgba(32, 32, 32, 0.04);
+  --hg-shadow-md: 0 6px 20px rgba(32, 32, 32, 0.08);
+  --hg-shadow-lg: 0 14px 36px rgba(32, 32, 32, 0.10);
+
+  /* Transitions */
+  --hg-transition-fast: 180ms cubic-bezier(0.4, 0, 0.2, 1);
+  --hg-transition-base: 280ms cubic-bezier(0.4, 0, 0.2, 1);
+}

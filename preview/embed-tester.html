@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iframe Embed Tester — Hikmah Grafika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <style>
+    .hg-tester-bar {
+      background: var(--hg-color-dark);
+      color: var(--hg-color-white);
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .hg-tester-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .hg-tester-select {
+      padding: 0.45rem 0.75rem;
+      border-radius: var(--hg-radius-sm);
+      border: 1px solid var(--hg-color-dark-muted);
+      background: #2c2c2c;
+      color: var(--hg-color-white);
+      font-family: inherit;
+      font-size: var(--hg-text-xs);
+    }
+    .hg-viewport-btn {
+      padding: 0.45rem 0.75rem;
+      border-radius: var(--hg-radius-sm);
+      border: 1px solid var(--hg-color-dark-muted);
+      background: transparent;
+      color: var(--hg-color-white);
+      font-size: var(--hg-text-xs);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .hg-viewport-btn.is-active {
+      background: var(--hg-color-primary);
+      border-color: var(--hg-color-primary);
+    }
+    .hg-tester-stage {
+      padding: 1.5rem 1rem;
+      display: flex;
+      justify-content: center;
+      background: var(--hg-color-gray-200);
+      min-height: calc(100vh - 64px);
+    }
+    .hg-tester-frame {
+      width: 100%;
+      max-width: 1200px;
+      height: 760px;
+      border: 2px dashed var(--hg-color-gray-300);
+      border-radius: var(--hg-radius-md);
+      background: var(--hg-color-white);
+      transition: max-width 240ms ease;
+    }
+  </style>
+</head>
+<body class="hg-embed-body">
+  <div class="hg-tester-bar">
+    <div class="hg-tester-controls">
+      <a href="../index.html" class="hg-btn hg-btn--outline hg-btn--sm">&larr; Preview Center</a>
+      <select id="component-select" class="hg-tester-select" aria-label="Pilih komponen">
+        <option value="../components/hero/index.html">A. Hero Section</option>
+        <option value="../components/services/index.html">B. Services Section</option>
+        <option value="../components/catalog/index.html">C. Product Catalog</option>
+        <option value="../components/portfolio/index.html">D. Portfolio Gallery</option>
+      </select>
+    </div>
+    <div class="hg-tester-controls" role="group" aria-label="Pilih lebar viewport">
+      <button type="button" class="hg-viewport-btn is-active" data-width="1200px">Desktop (1200px)</button>
+      <button type="button" class="hg-viewport-btn" data-width="768px">Tablet (768px)</button>
+      <button type="button" class="hg-viewport-btn" data-width="375px">Mobile (375px)</button>
+    </div>
+  </div>
+
+  <div class="hg-tester-stage">
+    <iframe
+      id="preview-iframe"
+      class="hg-tester-frame"
+      src="../components/hero/index.html"
+      title="Preview Komponen Hikmah Grafika"
+    ></iframe>
+  </div>
+
+  <script>
+    (function () {
+      const select = document.getElementById('component-select');
+      const iframe = document.getElementById('preview-iframe');
+      const buttons = document.querySelectorAll('.hg-viewport-btn');
+
+      const params = new URLSearchParams(window.location.search);
+      const initial = params.get('component');
+      if (initial) {
+        const target = `../components/${initial}/index.html`;
+        select.value = target;
+        iframe.src = target;
+      }
+
+      select.addEventListener('change', () => {
+        iframe.src = select.value;
+      });
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          buttons.forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          iframe.style.maxWidth = btn.getAttribute('data-width');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

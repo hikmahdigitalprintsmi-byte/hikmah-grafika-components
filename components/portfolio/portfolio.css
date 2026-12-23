@@ -1,0 +1,182 @@
+/* ==========================================================================
+   Hikmah Grafika — Portfolio Gallery Component
+   Namespace: .hg-portfolio*
+   ========================================================================== */
+
+.hg-portfolio {
+  width: 100%;
+  background-color: var(--hg-color-white);
+  padding-block: var(--hg-section-py);
+}
+
+.hg-portfolio-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--hg-space-2);
+  margin-bottom: var(--hg-space-8);
+}
+
+.hg-portfolio-filter-btn {
+  padding: 0.55rem 1.05rem;
+  border-radius: var(--hg-radius-full);
+  border: 1px solid var(--hg-color-gray-300);
+  background-color: var(--hg-color-white);
+  color: var(--hg-color-dark-muted);
+  font-size: var(--hg-text-xs);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--hg-transition-fast),
+              border-color var(--hg-transition-fast),
+              color var(--hg-transition-fast);
+}
+
+.hg-portfolio-filter-btn:hover {
+  border-color: var(--hg-color-primary);
+  color: var(--hg-color-primary);
+}
+
+.hg-portfolio-filter-btn.is-active {
+  background-color: var(--hg-color-primary);
+  border-color: var(--hg-color-primary);
+  color: var(--hg-color-white);
+}
+
+.hg-portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--hg-space-5);
+}
+
+.hg-portfolio-item {
+  position: relative;
+  margin: 0;
+  border-radius: var(--hg-radius-md);
+  overflow: hidden;
+  background-color: var(--hg-color-gray-100);
+  border: 1px solid var(--hg-color-gray-200);
+  box-shadow: var(--hg-shadow-sm);
+  cursor: pointer;
+  transition: transform var(--hg-transition-base),
+              box-shadow var(--hg-transition-base);
+}
+
+.hg-portfolio-item:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--hg-shadow-md);
+}
+
+.hg-portfolio-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.hg-portfolio-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 380ms ease;
+}
+
+.hg-portfolio-item:hover .hg-portfolio-img {
+  transform: scale(1.04);
+}
+
+.hg-portfolio-info {
+  padding: var(--hg-space-4) var(--hg-space-5);
+  background-color: var(--hg-color-white);
+}
+
+.hg-portfolio-cat {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--hg-color-primary);
+  margin-bottom: 0.25rem;
+}
+
+.hg-portfolio-title {
+  margin: 0 0 0.25rem;
+  font-size: var(--hg-text-base);
+  font-weight: 700;
+  color: var(--hg-color-dark);
+  line-height: 1.35;
+}
+
+.hg-portfolio-client {
+  margin: 0;
+  font-size: var(--hg-text-xs);
+  color: var(--hg-color-text-secondary);
+}
+
+/* Lightbox Modal */
+.hg-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: var(--hg-space-4);
+  background-color: rgba(32, 32, 32, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+.hg-lightbox.is-open {
+  display: flex;
+}
+
+.hg-lightbox-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  background-color: var(--hg-color-white);
+  border-radius: var(--hg-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--hg-shadow-lg);
+}
+
+.hg-lightbox-close {
+  position: absolute;
+  top: var(--hg-space-3);
+  right: var(--hg-space-3);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(32, 32, 32, 0.85);
+  color: var(--hg-color-white);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hg-lightbox-img {
+  width: 100%;
+  max-height: 440px;
+  object-fit: cover;
+  background-color: var(--hg-color-gray-100);
+}
+
+.hg-lightbox-body {
+  padding: var(--hg-space-5) var(--hg-space-6);
+}
+
+.hg-lightbox-title {
+  margin: 0.25rem 0 var(--hg-space-2);
+  font-size: var(--hg-text-xl);
+  font-weight: 700;
+  color: var(--hg-color-dark);
+}
+
+.hg-lightbox-caption {
+  margin: 0 0 var(--hg-space-4);
+  font-size: var(--hg-text-sm);
+  color: var(--hg-color-text-secondary);
+  line-height: 1.6;
+}

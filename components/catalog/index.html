@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk Percetakan — Hikmah Grafika</title>
+  <meta name="description" content="Jelajahi katalog produk cetak Hikmah Grafika: spanduk flexi, roll-up banner, stiker vinyl, kartu nama, brosur, undangan, dan neon box.">
+  <meta property="og:title" content="Katalog Produk — Hikmah Grafika">
+  <meta property="og:description" content="Temukan produk cetak dan media advertising berkualitas sesuai kebutuhan bisnis Anda.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/animations.css">
+  <link rel="stylesheet" href="./catalog.css">
+</head>
+<body class="hg-embed-body">
+  <main>
+    <section class="hg-catalog" aria-labelledby="hg-catalog-heading">
+      <div class="hg-container">
+        <header class="hg-section-header hg-reveal">
+          <span class="hg-eyebrow">Katalog Produk</span>
+          <h1 id="hg-catalog-heading" class="hg-title">Produk Cetak &amp; Media Promosi Pilihan</h1>
+          <p class="hg-subtitle">
+            Pilih kategori produk di bawah ini untuk melihat spesifikasi bahan dan konsultasikan kebutuhan ukuran maupun jumlah cetak langsung bersama tim kami.
+          </p>
+        </header>
+
+        <div class="hg-filter-bar" role="group" aria-label="Filter kategori produk">
+          <button type="button" class="hg-filter-btn is-active" data-hg-filter="all" aria-pressed="true">Semua Produk</button>
+          <button type="button" class="hg-filter-btn" data-hg-filter="banner" aria-pressed="false">Banner &amp; Spanduk</button>
+          <button type="button" class="hg-filter-btn" data-hg-filter="stiker" aria-pressed="false">Stiker &amp; Label</button>
+          <button type="button" class="hg-filter-btn" data-hg-filter="cetak-kertas" aria-pressed="false">Cetak Kertas</button>
+          <button type="button" class="hg-filter-btn" data-hg-filter="advertising" aria-pressed="false">Advertising</button>
+        </div>
+
+        <div id="hg-catalog-grid" class="hg-catalog-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../assets/js/main.js" defer></script>
+  <script src="../../assets/data/products.js" defer></script>
+  <script src="../../assets/js/catalog.js" defer></script>
+</body>
+</html>
